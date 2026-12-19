@@ -26,6 +26,10 @@ ingredients_list = st.multiselect(
     , max_selections=5
 )
 
+pd_df=my_dataframe.to_pandas()
+st.dataframe(pd_df)
+st.stop()
+
 if ingredients_list:
 
     ingredients_string = ''
